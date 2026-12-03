@@ -204,7 +204,7 @@
               , r = n.n(i)
               , a = n(314)
               , o = n.n(a)()(r());
-            o.push([e.id, "\n.menu {\n\tposition: absolute;\n\tleft: 0;\n\ttop: 0;\n\twidth: 100%;\n\theight: 100%;\n\tbackground-color: rgba(10,10,20,0.8);\n\ttext-align: center;\n}\n\n.menu > .logo {\n\tdisplay: block;\n\tmargin: 80px auto 180px auto;\n\tpadding: 0;\n\twidth: 1000px;\n\theight: 200px;\n\tpointer-events: auto;\n\tuser-select: none;\n\t-webkit-user-select: none;\n\t-webkit-filter: drop-shadow(0 0 3px #000);\n\tfilter: drop-shadow(0 0 3px #000);\n}\n\n.lamante-dev-toast {\n\tposition: fixed;\n\ttop: 26px;\n\tleft: 50%;\n\ttransform: translateX(-50%);\n\tz-index: 99999;\n\tpadding: 14px 36px;\n\tbackground-color: rgba(15, 24, 58, 0.96);\n\tborder-top: 4px solid #38bdf8;\n\tborder-bottom: 3px solid #1e3a8a;\n\tcolor: #ffffff;\n\tfont-family: ForcedSquare, Arial, sans-serif;\n\tfont-size: 32px;\n\tletter-spacing: 0.5px;\n\tclip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);\n\tbox-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);\n\tpointer-events: none;\n\ttransition: opacity 0.35s ease, transform 0.35s ease;\n}\n.lamante-dev-toast.fade-out {\n\topacity: 0;\n\ttransform: translateX(-50%) translateY(-14px);\n}\n\n.car-editor-picker {\n\tposition: absolute;\n\tleft: 50%;\n\ttop: 50%;\n\ttransform: translate(-50%, -50%);\n\twidth: min(860px, 94vw);\n\tmax-height: 88vh;\n\tbackground-color: var(--surface-color);\n\tdisplay: flex;\n\tflex-direction: column;\n\tpointer-events: auto;\n\tbox-shadow: 0 12px 40px rgba(0,0,0,0.65);\n\tz-index: 5;\n}\n.car-editor-picker > .picker-header {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 10px 16px;\n\tbackground-color: var(--surface-secondary-color);\n}\n.car-editor-picker > .picker-header > h2 {\n\tmargin: 0;\n\tfont-size: 34px;\n\tcolor: #ffffff;\n}\n.car-editor-grid {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 16px;\n\tpadding: 18px;\n\toverflow-y: auto;\n}\n@media (max-width: 680px) {\n\t.car-editor-grid {\n\t\tgrid-template-columns: repeat(2, minmax(0, 1fr));\n\t}\n}\n.car-editor-card {\n\tposition: relative;\n\taspect-ratio: 1 / 1;\n\tbackground: linear-gradient(155deg, #101d3e 0%, #091124 100%);\n\tborder: 4px solid #060a14;\n\tclip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0 calc(100% - 16px), 0 16px);\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 12px 10px 10px 10px;\n\tbox-sizing: border-box;\n\tcursor: pointer;\n\tpointer-events: auto;\n\ttransition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;\n}\n.car-editor-card:hover {\n\ttransform: translateY(-4px);\n\tborder-color: #38bdf8;\n\tbackground: linear-gradient(155deg, #182d5e 0%, #0d1a36 100%);\n}\n.car-editor-card.selected {\n\tborder-color: #38bdf8;\n\tbox-shadow: inset 0 0 0 2px #38bdf8;\n}\n.car-editor-card > canvas, .car-editor-card > img {\n\twidth: 100%;\n\theight: 72%;\n\tobject-fit: contain;\n\tpointer-events: none;\n}\n.car-editor-card > .card-title {\n\tmargin: 4px 0 0 0;\n\tfont-size: 20px;\n\tcolor: #ffffff;\n\ttext-align: center;\n\tline-height: 1.05;\n\tpointer-events: none;\n}\n.car-editor-card > .card-badge {\n\tposition: absolute;\n\ttop: 8px;\n\tright: 10px;\n\tbackground-color: #16a34a;\n\tcolor: #ffffff;\n\tfont-size: 13px;\n\tpadding: 2px 7px;\n\tclip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);\n\tpointer-events: none;\n}\n\n.car-editor-ui {\n\tposition: absolute;\n\tleft: 0;\n\ttop: 0;\n\twidth: 100%;\n\theight: 100%;\n\tpointer-events: none;\n\tz-index: 4;\n}\n.car-editor-ui > .top {\n\twidth: 100%;\n\tmin-height: 52px;\n\tbackground-color: var(--surface-color);\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 8px;\n\tpadding: 4px 10px;\n\tbox-sizing: border-box;\n\tpointer-events: auto;\n}\n.car-editor-ui > .top > .top-left, .car-editor-ui > .top > .top-right {\n\tdisplay: flex;\n\talign-items: center;\n\tgap: 6px;\n\tflex-wrap: wrap;\n}\n.car-editor-ui > .top .editor-title {\n\tmargin: 0 8px;\n\tfont-size: 26px;\n\tcolor: #ffffff;\n}\n.car-editor-ui > .top .button {\n\tfont-size: 20px;\n\tpadding: 6px 14px;\n\tpointer-events: auto;\n}\n.car-editor-ui > .editor-dock-wrap {\n\tposition: absolute;\n\tleft: 50%;\n\tbottom: 12px;\n\ttransform: translateX(-50%);\n\twidth: min(880px, 96vw);\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tpointer-events: none;\n\ttransition: transform 0.22s ease;\n}\n.car-editor-ui > .editor-dock-wrap.collapsed {\n\ttransform: translateX(-50%) translateY(calc(100% - 36px));\n}\n.car-editor-ui .dock-collapse-btn {\n\tpointer-events: auto;\n\tfont-size: 17px;\n\tpadding: 4px 18px;\n\tmargin-bottom: -1px;\n}\n.car-editor-ui .editor-dock {\n\twidth: 100%;\n\tbackground-color: rgba(20, 30, 68, 0.94);\n\tborder-top: 2px solid #3b539e;\n\tpadding: 10px 14px;\n\tbox-sizing: border-box;\n\tdisplay: flex;\n\tflex-direction: column;\n\tgap: 8px;\n\tpointer-events: auto;\n\tbox-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);\n}\n.car-editor-ui .dock-row {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 8px;\n\tflex-wrap: wrap;\n}\n.car-editor-ui .mode-group {\n\tdisplay: flex;\n\tgap: 6px;\n\talign-items: center;\n}\n.car-editor-ui .mode-group .button {\n\tfont-size: 20px;\n\tpadding: 5px 16px;\n}\n.car-editor-ui .selected-label {\n\tmargin: 0;\n\tfont-size: 22px;\n\tcolor: #b3c1ff;\n}\n.car-editor-ui .selected-label > span {\n\tcolor: #ffffff;\n}\n.car-editor-ui .parts-strip {\n\tdisplay: flex;\n\tgap: 6px;\n\toverflow-x: auto;\n\tpadding: 2px 0 4px 0;\n}\n.car-editor-ui .parts-strip > .part-btn {\n\tfont-size: 16px;\n\tpadding: 4px 11px;\n\twhite-space: nowrap;\n\tflex-shrink: 0;\n}\n.car-editor-ui .axes-grid {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 10px;\n}\n@media (max-width: 700px) {\n\t.car-editor-ui .axes-grid {\n\t\tgrid-template-columns: 1fr;\n\t\tgap: 6px;\n\t}\n}\n.car-editor-ui .axis-control {\n\tdisplay: flex;\n\talign-items: center;\n\tgap: 6px;\n\tbackground-color: rgba(9, 15, 36, 0.72);\n\tpadding: 5px 8px;\n}\n.car-editor-ui .axis-tag {\n\tfont-size: 18px;\n\tfont-weight: bold;\n\tmin-width: 20px;\n\ttext-align: center;\n}\n.car-editor-ui .axis-tag.ax-x { color: #ff556e; }\n.car-editor-ui .axis-tag.ax-y { color: #4ade80; }\n.car-editor-ui .axis-tag.ax-z { color: #38bdf8; }\n.car-editor-ui .axis-nudge {\n\tfont-size: 18px;\n\tpadding: 2px 9px;\n\tmin-width: 28px;\n}\n.car-editor-ui .axis-range {\n\tflex: 1;\n\tmin-width: 60px;\n\taccent-color: #38bdf8;\n\tcursor: pointer;\n}\n.car-editor-ui .axis-val {\n\tmin-width: 50px;\n\ttext-align: right;\n\tfont-size: 16px;\n\tcolor: #e2e8f0;\n}\n.car-editor-ui .editor-hint {\n\tmargin: 0;\n\tfont-size: 15px;\n\tcolor: #94a3b8;\n\ttext-align: center;\n}\n\n.exhaust-picker-backdrop {\n\tposition: absolute;\n\tinset: 0;\n\tbackground-color: rgba(6, 10, 24, 0.78);\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpointer-events: auto;\n\tz-index: 20;\n}\n.exhaust-picker-modal {\n\twidth: min(820px, 94vw);\n\tmax-height: 86vh;\n\tbackground-color: #0e3562;\n\tborder: 4px solid #060a14;\n\tdisplay: flex;\n\tflex-direction: column;\n\tbox-shadow: 0 16px 48px rgba(0, 0, 0, 0.75);\n}\n.exhaust-picker-modal > .modal-header {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 10px 16px;\n\tbackground-color: #0a2444;\n}\n.exhaust-picker-modal > .modal-header > h2 {\n\tmargin: 0;\n\tfont-size: 30px;\n\tcolor: #ffffff;\n}\n.exhaust-grid {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(4, minmax(0, 1fr));\n\tgap: 14px;\n\tpadding: 16px;\n\toverflow-y: auto;\n}\n@media (max-width: 720px) {\n\t.exhaust-grid {\n\t\tgrid-template-columns: repeat(2, minmax(0, 1fr));\n\t}\n}\n.exhaust-card {\n\tposition: relative;\n\taspect-ratio: 1 / 1;\n\tbackground: linear-gradient(155deg, #0b1829 0%, #050c16 100%);\n\tborder: 5px solid #02050a;\n\tclip-path: polygon(18px 0, calc(100% - 18px) 0, 100% 18px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 18px 100%, 0 calc(100% - 18px), 0 18px);\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 10px 8px;\n\tbox-sizing: border-box;\n\tcursor: pointer;\n\ttransition: transform 0.14s ease, background 0.14s ease;\n}\n.exhaust-card:hover {\n\ttransform: translateY(-4px);\n\tbackground: linear-gradient(155deg, #163358 0%, #0a1b30 100%);\n}\n.exhaust-card.active {\n\tbox-shadow: inset 0 0 0 4px #38bdf8;\n\tbackground: linear-gradient(155deg, #1b4372 0%, #0d223d 100%);\n}\n.exhaust-card > canvas {\n\twidth: 100%;\n\theight: 76%;\n\tpointer-events: none;\n}\n.exhaust-card > .ex-name {\n\tmargin: 0;\n\tfont-size: 17px;\n\tcolor: #ffffff;\n\ttext-align: center;\n\tline-height: 1.05;\n\tpointer-events: none;\n}\n\n.menu .button-image {\n\tdisplay: inline-block;\n\tmargin: 10px 0;\n\tpadding: 0;\n\twidth: 200px;\n\theight: 200px;\n\tpointer-events: auto;\n}\n.menu .button-image > img {\n\tmargin: 40px 40px 0 40px;\n\tpadding: 0;\n\twidth: 96px;\n\ttransition: transform 0.2s ease-in-out;\n\tpointer-events: none;\n}\n.menu .button-image:not(:disabled):hover > img {\n\ttransform: translateY(-10px);\n}\n@media (hover: none) {\n\t.menu .button-image:not(:disabled):hover > img {\n\t\ttransform: none;\n\t}\n}\n.menu .button-image > p {\n\tmargin: 0;\n\tpadding: 0;\n\tcolor: var(--text-color);\n\tfont-size: 27px;\n}\n\n.menu > .lamante-settings-btn {\n\tposition: absolute;\n\tleft: 16px;\n\ttop: 16px;\n\tmargin: 0;\n\tz-index: 1;\n}\n.menu > .lamante-settings-btn > p {\n\tfont-size: 22px;\n\tpadding: 0 6px;\n}\n\n@keyframes lamante-rainbow-shift {\n\t0% { background-position: 0% 50%; filter: drop-shadow(0 0 6px rgba(255, 0, 128, 0.7)); }\n\t50% { background-position: 100% 50%; filter: drop-shadow(0 0 10px rgba(0, 255, 255, 0.9)); }\n\t100% { background-position: 200% 50%; filter: drop-shadow(0 0 6px rgba(255, 0, 128, 0.7)); }\n}\n\n.settings-menu > .container > .setting > p.rainbow-skin-text {\n\tbackground: linear-gradient(90deg, #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0080ff, #8000ff, #ff0080, #ff0040);\n\tbackground-size: 200% auto;\n\t-webkit-background-clip: text;\n\tbackground-clip: text;\n\t-webkit-text-fill-color: transparent;\n\tcolor: transparent;\n\tfont-weight: bold;\n\tanimation: lamante-rainbow-shift 2.5s linear infinite;\n}\n\nbody.lamante-rainbow-highlight .button::after {\n\tbackground: linear-gradient(90deg, #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0080ff, #8000ff, #ff0080, #ff0040) !important;\n\tbackground-size: 200% 100% !important;\n\tborder-bottom: 2px solid #ffffff !important;\n\tanimation: lamante-rainbow-shift 2s linear infinite !important;\n}\nbody.lamante-rainbow-highlight .button:hover {\n\ttext-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);\n}\n\n.settings-menu > .container > .car-model-chooser {\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tmargin: 18px 10px 8px 10px;\n\tpadding: 12px 16px;\n\tbackground-color: rgba(17, 32, 82, 0.45);\n\tclip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);\n}\n.settings-menu > .container > .car-model-chooser > .choose-car-model-btn {\n\tmin-width: 280px;\n\tpadding: 10px 24px;\n\tfont-size: 28px;\n\tpointer-events: auto;\n}\n.settings-menu > .container > .car-model-chooser > .chosen-car-model-label {\n\tmargin: 10px 0 2px 0;\n\tpadding: 0;\n\tfont-size: 24px;\n\tcolor: #b3c1ff;\n}\n.settings-menu > .container > .car-model-chooser > .chosen-car-model-label > span {\n\tcolor: #ffffff;\n\tfont-weight: bold;\n}\n\n.car-model-preview {\n\tposition: absolute;\n\tleft: 0;\n\ttop: 0;\n\twidth: 100%;\n\theight: 100%;\n\tpointer-events: none;\n}\n.car-model-preview > .top {\n\twidth: 100%;\n\theight: 48px;\n\tbackground-color: var(--surface-color);\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 0 8px;\n\tbox-sizing: border-box;\n\tpointer-events: auto;\n}\n.car-model-preview > .top > .preview-title {\n\tmargin: 0;\n\tfont-size: 30px;\n\tcolor: var(--text-color);\n}\n.car-model-preview > .arrow-btn {\n\tposition: absolute;\n\ttop: calc(50% - 44px);\n\twidth: 84px;\n\theight: 88px;\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpointer-events: auto;\n\tz-index: 2;\n}\n.car-model-preview > .arrow-btn.left {\n\tleft: 28px;\n}\n.car-model-preview > .arrow-btn.right {\n\tright: 28px;\n}\n.car-model-preview > .arrow-btn > img {\n\twidth: 48px;\n\theight: 48px;\n\tpointer-events: none;\n}\n.car-model-preview > .bottom-dock {\n\tposition: absolute;\n\tleft: 50%;\n\tbottom: 24px;\n\ttransform: translateX(-50%);\n\tbackground-color: var(--surface-color);\n\tpadding: 14px 32px;\n\tmin-width: 440px;\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tgap: 10px;\n\tclip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);\n\tpointer-events: auto;\n\tbox-shadow: 0 8px 24px rgba(0,0,0,0.45);\n}\n.car-model-preview > .bottom-dock > .car-name {\n\tmargin: 0;\n\tfont-size: 36px;\n\tcolor: #ffffff;\n}\n.car-model-preview > .bottom-dock > .car-spec {\n\tmargin: 0;\n\tfont-size: 20px;\n\tcolor: #b3c1ff;\n}\n.car-model-preview > .bottom-dock > .choose-btn {\n\tmin-width: 240px;\n\tfont-size: 28px;\n\tpadding: 8px 24px;\n}\n\n.menu > .bottom-buttons {\n\tmargin: 4px;\n\tpadding: 0;\n\tposition: absolute;\n\tleft: 0;\n\tbottom: 0;\n}\n\n.menu > .bottom-buttons > .small {\n\tpadding: 6px 12px;\n\tclip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);\n\tfont-size: 22px;\n}\n.menu > .bottom-buttons > .small > img {\n\tvertical-align: middle;\n}\n\n.menu > .discord-link {\n\tdisplay: block;\n\tposition: absolute;\n\tright: 0;\n\tbottom: 0;\n\tmargin: 0;\n\tpadding: 0;\n\tpointer-events: auto;\n}\n.menu > .discord-link > img {\n\tmargin: 8px 16px;\n\tpadding: 0;\n\theight: 40px;\n}\n\n.menu > .info {\n\tposition: absolute;\n\tleft: 0;\n\tbottom: 0;\n\twidth: 100%;\n}\n.menu > .info > a {\n\tdisplay: block;\n\tmargin: 0 auto;\n\tpadding: 5px;\n\twidth: fit-content;\n\tcolor: var(--text-color);\n\ttext-decoration: none;\n\tfont-size: 20px;\n\tpointer-events: auto;\n}\n.menu > .info > a:hover, .menu > .info > a:focus-visible {\n\ttext-decoration: underline;\n\toutline: none;\n}\n", ""]);
+            o.push([e.id, "\n.menu {\n\tposition: absolute;\n\tleft: 0;\n\ttop: 0;\n\twidth: 100%;\n\theight: 100%;\n\tbackground-color: rgba(10,10,20,0.8);\n\ttext-align: center;\n}\n\n.menu > .logo {\n\tdisplay: block;\n\tmargin: 80px auto 180px auto;\n\tpadding: 0;\n\twidth: 1000px;\n\theight: 200px;\n\tpointer-events: auto;\n\tuser-select: none;\n\t-webkit-user-select: none;\n\t-webkit-filter: drop-shadow(0 0 3px #000);\n\tfilter: drop-shadow(0 0 3px #000);\n}\n\n.lamante-dev-toast {\n\tposition: fixed;\n\ttop: 26px;\n\tleft: 50%;\n\ttransform: translateX(-50%);\n\tz-index: 99999;\n\tpadding: 14px 36px;\n\tbackground-color: rgba(15, 24, 58, 0.96);\n\tborder-top: 4px solid #38bdf8;\n\tborder-bottom: 3px solid #1e3a8a;\n\tcolor: #ffffff;\n\tfont-family: ForcedSquare, Arial, sans-serif;\n\tfont-size: 32px;\n\tletter-spacing: 0.5px;\n\tclip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);\n\tbox-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);\n\tpointer-events: none;\n\ttransition: opacity 0.35s ease, transform 0.35s ease;\n}\n.lamante-dev-toast.fade-out {\n\topacity: 0;\n\ttransform: translateX(-50%) translateY(-14px);\n}\n\n@keyframes lamante-progress-glow {\n\t0% { background-position: 0 0, 0% 50%; }\n\t100% { background-position: 44px 0, 200% 50%; }\n}\n.settings-menu.missing-models-menu {\n\ttransition: opacity 0.35s ease;\n}\n.settings-menu.missing-models-menu.fade-out {\n\topacity: 0;\n\tpointer-events: none;\n}\n.settings-menu.missing-models-menu .car-model-chooser > .mm-missing-label {\n\tmargin: 4px 0 8px 0;\n\ttext-align: center;\n\twhite-space: normal;\n\tline-height: 1.3;\n}\n.settings-menu.missing-models-menu .car-model-chooser > .mm-question-label {\n\tmargin: 4px 0 14px 0;\n\tcolor: var(--text-color);\n\tfont-size: 28px;\n\ttext-align: center;\n}\n.settings-menu.missing-models-menu .mm-progress-area {\n\twidth: 100%;\n\tmargin: 12px 0 4px 0;\n\ttext-align: center;\n}\n.settings-menu.missing-models-menu .mm-progress-outer {\n\tmargin: 0 auto;\n\tpadding: 12px 16px;\n\twidth: 100%;\n\tbox-sizing: border-box;\n\tbackground-color: var(--surface-color);\n\tclip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);\n}\n.settings-menu.missing-models-menu .mm-progress-track {\n\twidth: 100%;\n\theight: 24px;\n\tbackground-color: #224;\n\tclip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);\n\tbox-shadow: inset 0 0 6px #000;\n\toverflow: hidden;\n\tposition: relative;\n}\n.settings-menu.missing-models-menu .mm-progress-fill {\n\twidth: 0%;\n\theight: 100%;\n\tbackground-image: repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.28) 0px, rgba(255, 255, 255, 0.28) 11px, transparent 11px, transparent 22px), linear-gradient(90deg, #4b6cb7, #38bdf8, #b3c1ff, #ffffff, #38bdf8, #4b6cb7);\n\tbackground-size: 44px 44px, 200% 100%;\n\tanimation: lamante-progress-glow 1.1s linear infinite;\n\ttransition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);\n\tbox-shadow: inset 0 0 6px rgba(0, 0, 0, 0.45), 0 0 14px rgba(179, 193, 255, 0.75);\n\tclip-path: polygon(3px 0, 100% 0, calc(100% - 3px) 100%, 0 100%);\n}\n.settings-menu.missing-models-menu .mm-progress-status {\n\tmargin: 10px 0 2px 0;\n\tfont-size: 24px;\n\tcolor: #b3c1ff;\n}\n.settings-menu.missing-models-menu .mm-progress-status > span {\n\tcolor: #ffffff;\n\tfont-weight: bold;\n}\n\n.car-editor-picker {\n\tposition: absolute;\n\tleft: 50%;\n\ttop: 50%;\n\ttransform: translate(-50%, -50%);\n\twidth: min(860px, 94vw);\n\tmax-height: 88vh;\n\tbackground-color: var(--surface-color);\n\tdisplay: flex;\n\tflex-direction: column;\n\tpointer-events: auto;\n\tbox-shadow: 0 12px 40px rgba(0,0,0,0.65);\n\tz-index: 5;\n}\n.car-editor-picker > .picker-header {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 10px 16px;\n\tbackground-color: var(--surface-secondary-color);\n}\n.car-editor-picker > .picker-header > h2 {\n\tmargin: 0;\n\tfont-size: 34px;\n\tcolor: #ffffff;\n}\n.car-editor-grid {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 16px;\n\tpadding: 18px;\n\toverflow-y: auto;\n}\n@media (max-width: 680px) {\n\t.car-editor-grid {\n\t\tgrid-template-columns: repeat(2, minmax(0, 1fr));\n\t}\n}\n.car-editor-card {\n\tposition: relative;\n\taspect-ratio: 1 / 1;\n\tbackground: linear-gradient(155deg, #101d3e 0%, #091124 100%);\n\tborder: 4px solid #060a14;\n\tclip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0 calc(100% - 16px), 0 16px);\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 12px 10px 10px 10px;\n\tbox-sizing: border-box;\n\tcursor: pointer;\n\tpointer-events: auto;\n\ttransition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;\n}\n.car-editor-card:hover {\n\ttransform: translateY(-4px);\n\tborder-color: #38bdf8;\n\tbackground: linear-gradient(155deg, #182d5e 0%, #0d1a36 100%);\n}\n.car-editor-card.selected {\n\tborder-color: #38bdf8;\n\tbox-shadow: inset 0 0 0 2px #38bdf8;\n}\n.car-editor-card > canvas, .car-editor-card > img {\n\twidth: 100%;\n\theight: 72%;\n\tobject-fit: contain;\n\tpointer-events: none;\n}\n.car-editor-card > .card-title {\n\tmargin: 4px 0 0 0;\n\tfont-size: 20px;\n\tcolor: #ffffff;\n\ttext-align: center;\n\tline-height: 1.05;\n\tpointer-events: none;\n}\n.car-editor-card > .card-badge {\n\tposition: absolute;\n\ttop: 8px;\n\tright: 10px;\n\tbackground-color: #16a34a;\n\tcolor: #ffffff;\n\tfont-size: 13px;\n\tpadding: 2px 7px;\n\tclip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);\n\tpointer-events: none;\n}\n\n.car-editor-ui {\n\tposition: absolute;\n\tleft: 0;\n\ttop: 0;\n\twidth: 100%;\n\theight: 100%;\n\tpointer-events: none;\n\tz-index: 4;\n}\n.car-editor-ui > .top {\n\twidth: 100%;\n\tmin-height: 52px;\n\tbackground-color: var(--surface-color);\n\tdisplay: flex;\n\tflex-wrap: wrap;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 8px;\n\tpadding: 4px 10px;\n\tbox-sizing: border-box;\n\tpointer-events: auto;\n}\n.car-editor-ui > .top > .top-left, .car-editor-ui > .top > .top-right {\n\tdisplay: flex;\n\talign-items: center;\n\tgap: 6px;\n\tflex-wrap: wrap;\n}\n.car-editor-ui > .top .editor-title {\n\tmargin: 0 8px;\n\tfont-size: 26px;\n\tcolor: #ffffff;\n}\n.car-editor-ui > .top .button {\n\tfont-size: 20px;\n\tpadding: 6px 14px;\n\tpointer-events: auto;\n}\n.car-editor-ui > .editor-dock-wrap {\n\tposition: absolute;\n\tleft: 50%;\n\tbottom: 12px;\n\ttransform: translateX(-50%);\n\twidth: min(880px, 96vw);\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tpointer-events: none;\n\ttransition: transform 0.22s ease;\n}\n.car-editor-ui > .editor-dock-wrap.collapsed {\n\ttransform: translateX(-50%) translateY(calc(100% - 36px));\n}\n.car-editor-ui .dock-collapse-btn {\n\tpointer-events: auto;\n\tfont-size: 17px;\n\tpadding: 4px 18px;\n\tmargin-bottom: -1px;\n}\n.car-editor-ui .editor-dock {\n\twidth: 100%;\n\tbackground-color: rgba(20, 30, 68, 0.94);\n\tborder-top: 2px solid #3b539e;\n\tpadding: 10px 14px;\n\tbox-sizing: border-box;\n\tdisplay: flex;\n\tflex-direction: column;\n\tgap: 8px;\n\tpointer-events: auto;\n\tbox-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);\n}\n.car-editor-ui .dock-row {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tgap: 8px;\n\tflex-wrap: wrap;\n}\n.car-editor-ui .mode-group {\n\tdisplay: flex;\n\tgap: 6px;\n\talign-items: center;\n}\n.car-editor-ui .mode-group .button {\n\tfont-size: 20px;\n\tpadding: 5px 16px;\n}\n.car-editor-ui .selected-label {\n\tmargin: 0;\n\tfont-size: 22px;\n\tcolor: #b3c1ff;\n}\n.car-editor-ui .selected-label > span {\n\tcolor: #ffffff;\n}\n.car-editor-ui .parts-strip {\n\tdisplay: flex;\n\tgap: 6px;\n\toverflow-x: auto;\n\tpadding: 2px 0 4px 0;\n}\n.car-editor-ui .parts-strip > .part-btn {\n\tfont-size: 16px;\n\tpadding: 4px 11px;\n\twhite-space: nowrap;\n\tflex-shrink: 0;\n}\n.car-editor-ui .axes-grid {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(3, minmax(0, 1fr));\n\tgap: 10px;\n}\n@media (max-width: 700px) {\n\t.car-editor-ui .axes-grid {\n\t\tgrid-template-columns: 1fr;\n\t\tgap: 6px;\n\t}\n}\n.car-editor-ui .axis-control {\n\tdisplay: flex;\n\talign-items: center;\n\tgap: 6px;\n\tbackground-color: rgba(9, 15, 36, 0.72);\n\tpadding: 5px 8px;\n}\n.car-editor-ui .axis-tag {\n\tfont-size: 18px;\n\tfont-weight: bold;\n\tmin-width: 20px;\n\ttext-align: center;\n}\n.car-editor-ui .axis-tag.ax-x { color: #ff556e; }\n.car-editor-ui .axis-tag.ax-y { color: #4ade80; }\n.car-editor-ui .axis-tag.ax-z { color: #38bdf8; }\n.car-editor-ui .axis-nudge {\n\tfont-size: 18px;\n\tpadding: 2px 9px;\n\tmin-width: 28px;\n}\n.car-editor-ui .axis-range {\n\tflex: 1;\n\tmin-width: 60px;\n\taccent-color: #38bdf8;\n\tcursor: pointer;\n}\n.car-editor-ui .axis-val {\n\tmin-width: 50px;\n\ttext-align: right;\n\tfont-size: 16px;\n\tcolor: #e2e8f0;\n}\n.car-editor-ui .editor-hint {\n\tmargin: 0;\n\tfont-size: 15px;\n\tcolor: #94a3b8;\n\ttext-align: center;\n}\n\n.exhaust-picker-backdrop {\n\tposition: absolute;\n\tinset: 0;\n\tbackground-color: rgba(6, 10, 24, 0.78);\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpointer-events: auto;\n\tz-index: 20;\n}\n.exhaust-picker-modal {\n\twidth: min(820px, 94vw);\n\tmax-height: 86vh;\n\tbackground-color: #0e3562;\n\tborder: 4px solid #060a14;\n\tdisplay: flex;\n\tflex-direction: column;\n\tbox-shadow: 0 16px 48px rgba(0, 0, 0, 0.75);\n}\n.exhaust-picker-modal > .modal-header {\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 10px 16px;\n\tbackground-color: #0a2444;\n}\n.exhaust-picker-modal > .modal-header > h2 {\n\tmargin: 0;\n\tfont-size: 30px;\n\tcolor: #ffffff;\n}\n.exhaust-grid {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(4, minmax(0, 1fr));\n\tgap: 14px;\n\tpadding: 16px;\n\toverflow-y: auto;\n}\n@media (max-width: 720px) {\n\t.exhaust-grid {\n\t\tgrid-template-columns: repeat(2, minmax(0, 1fr));\n\t}\n}\n.exhaust-card {\n\tposition: relative;\n\taspect-ratio: 1 / 1;\n\tbackground: linear-gradient(155deg, #0b1829 0%, #050c16 100%);\n\tborder: 5px solid #02050a;\n\tclip-path: polygon(18px 0, calc(100% - 18px) 0, 100% 18px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 18px 100%, 0 calc(100% - 18px), 0 18px);\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 10px 8px;\n\tbox-sizing: border-box;\n\tcursor: pointer;\n\ttransition: transform 0.14s ease, background 0.14s ease;\n}\n.exhaust-card:hover {\n\ttransform: translateY(-4px);\n\tbackground: linear-gradient(155deg, #163358 0%, #0a1b30 100%);\n}\n.exhaust-card.active {\n\tbox-shadow: inset 0 0 0 4px #38bdf8;\n\tbackground: linear-gradient(155deg, #1b4372 0%, #0d223d 100%);\n}\n.exhaust-card > canvas {\n\twidth: 100%;\n\theight: 76%;\n\tpointer-events: none;\n}\n.exhaust-card > .ex-name {\n\tmargin: 0;\n\tfont-size: 17px;\n\tcolor: #ffffff;\n\ttext-align: center;\n\tline-height: 1.05;\n\tpointer-events: none;\n}\n\n.menu .button-image {\n\tdisplay: inline-block;\n\tmargin: 10px 0;\n\tpadding: 0;\n\twidth: 200px;\n\theight: 200px;\n\tpointer-events: auto;\n}\n.menu .button-image > img {\n\tmargin: 40px 40px 0 40px;\n\tpadding: 0;\n\twidth: 96px;\n\ttransition: transform 0.2s ease-in-out;\n\tpointer-events: none;\n}\n.menu .button-image:not(:disabled):hover > img {\n\ttransform: translateY(-10px);\n}\n@media (hover: none) {\n\t.menu .button-image:not(:disabled):hover > img {\n\t\ttransform: none;\n\t}\n}\n.menu .button-image > p {\n\tmargin: 0;\n\tpadding: 0;\n\tcolor: var(--text-color);\n\tfont-size: 27px;\n}\n\n.menu > .lamante-settings-btn {\n\tposition: absolute;\n\tleft: 16px;\n\ttop: 16px;\n\tmargin: 0;\n\tz-index: 1;\n}\n.menu > .lamante-settings-btn > p {\n\tfont-size: 22px;\n\tpadding: 0 6px;\n}\n\n@keyframes lamante-rainbow-shift {\n\t0% { background-position: 0% 50%; filter: drop-shadow(0 0 6px rgba(255, 0, 128, 0.7)); }\n\t50% { background-position: 100% 50%; filter: drop-shadow(0 0 10px rgba(0, 255, 255, 0.9)); }\n\t100% { background-position: 200% 50%; filter: drop-shadow(0 0 6px rgba(255, 0, 128, 0.7)); }\n}\n\n.settings-menu > .container > .setting > p.rainbow-skin-text {\n\tbackground: linear-gradient(90deg, #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0080ff, #8000ff, #ff0080, #ff0040);\n\tbackground-size: 200% auto;\n\t-webkit-background-clip: text;\n\tbackground-clip: text;\n\t-webkit-text-fill-color: transparent;\n\tcolor: transparent;\n\tfont-weight: bold;\n\tanimation: lamante-rainbow-shift 2.5s linear infinite;\n}\n\nbody.lamante-rainbow-highlight .button::after {\n\tbackground: linear-gradient(90deg, #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0080ff, #8000ff, #ff0080, #ff0040) !important;\n\tbackground-size: 200% 100% !important;\n\tborder-bottom: 2px solid #ffffff !important;\n\tanimation: lamante-rainbow-shift 2s linear infinite !important;\n}\nbody.lamante-rainbow-highlight .button:hover {\n\ttext-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);\n}\n\nbody.lamante-rainbow-borders .button::before {\n\tcontent: '';\n\tposition: absolute;\n\tinset: 0;\n\tbackground: linear-gradient(90deg, #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0080ff, #8000ff, #ff0080, #ff0040);\n\tbackground-size: 200% 100%;\n\tanimation: lamante-rainbow-shift 2.2s linear infinite;\n\tclip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%, 8px 0, 9.5px 2px, 2.5px calc(100% - 2px), calc(100% - 9.5px) calc(100% - 2px), calc(100% - 2.5px) 2px, 9.5px 2px);\n\tpointer-events: none;\n\tz-index: 2;\n}\nbody.lamante-rainbow-borders .menu > .bottom-buttons > .small::before {\n\tclip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%, 4px 0, 5.5px 2px, 2.2px calc(100% - 2px), calc(100% - 5.5px) calc(100% - 2px), calc(100% - 2.2px) 2px, 5.5px 2px);\n}\nbody.lamante-rainbow-borders .button.main::before,\nbody.lamante-rainbow-borders .button.play::before {\n\tclip-path: polygon(0 0, 100% 0, calc(100% - 8px) 100%, 0 100%, 0 0, 2px 2px, 2px calc(100% - 2px), calc(100% - 9.5px) calc(100% - 2px), calc(100% - 2.5px) 2px, 2px 2px);\n}\n\n.settings-menu > .container > .car-model-chooser {\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tmargin: 18px 10px 8px 10px;\n\tpadding: 12px 16px;\n\tbackground-color: rgba(17, 32, 82, 0.45);\n\tclip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);\n}\n.settings-menu > .container > .car-model-chooser > .choose-car-model-btn {\n\tmin-width: 280px;\n\tpadding: 10px 24px;\n\tfont-size: 28px;\n\tpointer-events: auto;\n}\n.settings-menu > .container > .car-model-chooser > .chosen-car-model-label {\n\tmargin: 10px 0 2px 0;\n\tpadding: 0;\n\tfont-size: 24px;\n\tcolor: #b3c1ff;\n}\n.settings-menu > .container > .car-model-chooser > .chosen-car-model-label > span {\n\tcolor: #ffffff;\n\tfont-weight: bold;\n}\n\n.car-model-preview {\n\tposition: absolute;\n\tleft: 0;\n\ttop: 0;\n\twidth: 100%;\n\theight: 100%;\n\tpointer-events: none;\n}\n.car-model-preview > .top {\n\twidth: 100%;\n\theight: 48px;\n\tbackground-color: var(--surface-color);\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: space-between;\n\tpadding: 0 8px;\n\tbox-sizing: border-box;\n\tpointer-events: auto;\n}\n.car-model-preview > .top > .preview-title {\n\tmargin: 0;\n\tfont-size: 30px;\n\tcolor: var(--text-color);\n}\n.car-model-preview > .arrow-btn {\n\tposition: absolute;\n\ttop: calc(50% - 44px);\n\twidth: 84px;\n\theight: 88px;\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\tpointer-events: auto;\n\tz-index: 2;\n}\n.car-model-preview > .arrow-btn.left {\n\tleft: 28px;\n}\n.car-model-preview > .arrow-btn.right {\n\tright: 28px;\n}\n.car-model-preview > .arrow-btn > img {\n\twidth: 48px;\n\theight: 48px;\n\tpointer-events: none;\n}\n.car-model-preview > .bottom-dock {\n\tposition: absolute;\n\tleft: 50%;\n\tbottom: 24px;\n\ttransform: translateX(-50%);\n\tbackground-color: var(--surface-color);\n\tpadding: 14px 32px;\n\tmin-width: 440px;\n\tdisplay: flex;\n\tflex-direction: column;\n\talign-items: center;\n\tgap: 10px;\n\tclip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);\n\tpointer-events: auto;\n\tbox-shadow: 0 8px 24px rgba(0,0,0,0.45);\n}\n.car-model-preview > .bottom-dock > .car-name {\n\tmargin: 0;\n\tfont-size: 36px;\n\tcolor: #ffffff;\n}\n.car-model-preview > .bottom-dock > .car-spec {\n\tmargin: 0;\n\tfont-size: 20px;\n\tcolor: #b3c1ff;\n}\n.car-model-preview > .bottom-dock > .choose-btn {\n\tmin-width: 240px;\n\tfont-size: 28px;\n\tpadding: 8px 24px;\n}\n\n.menu > .bottom-buttons {\n\tmargin: 4px;\n\tpadding: 0;\n\tposition: absolute;\n\tleft: 0;\n\tbottom: 0;\n}\n\n.menu > .bottom-buttons > .small {\n\tpadding: 6px 12px;\n\tclip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);\n\tfont-size: 22px;\n}\n.menu > .bottom-buttons > .small > img {\n\tvertical-align: middle;\n}\n\n.menu > .discord-link {\n\tdisplay: block;\n\tposition: absolute;\n\tright: 0;\n\tbottom: 0;\n\tmargin: 0;\n\tpadding: 0;\n\tpointer-events: auto;\n}\n.menu > .discord-link > img {\n\tmargin: 8px 16px;\n\tpadding: 0;\n\theight: 40px;\n}\n\n.menu > .info {\n\tposition: absolute;\n\tleft: 0;\n\tbottom: 0;\n\twidth: 100%;\n}\n.menu > .info > a {\n\tdisplay: block;\n\tmargin: 0 auto;\n\tpadding: 5px;\n\twidth: fit-content;\n\tcolor: var(--text-color);\n\ttext-decoration: none;\n\tfont-size: 20px;\n\tpointer-events: auto;\n}\n.menu > .info > a:hover, .menu > .info > a:focus-visible {\n\ttext-decoration: underline;\n\toutline: none;\n}\n", ""]);
             const s = o
         }
         ,
@@ -27209,7 +27209,7 @@
                 }
                 this._targetCarModelId = selModelId;
                 this._isDisposed = !1;
-                if ("classic" !== selModelId && (!Pg.carModels || !Pg.carModels[selModelId]) && Pg.ensureCarModel) {
+                if ("classic" !== selModelId && Pg._customModelsInstalled && (!Pg.carModels || !Pg.carModels[selModelId]) && Pg.ensureCarModel) {
                     Pg.ensureCarModel(selModelId, !0).then((loaded => {
                         if (!this._isDisposed && this._targetCarModelId === selModelId && loaded) {
                             this.setCarModel(selModelId);
@@ -27651,14 +27651,21 @@
                             .multiply((new ui).makeScale(scale, scale, scale))
                             .multiply((new ui).makeTranslation(-midX, -baseY, -midZ));
                         const tireBoxes = [0, 1, 2, 3].map((() => ({ min: [1 / 0, 1 / 0, 1 / 0], max: [-1 / 0, -1 / 0, -1 / 0], count: 0 })));
+                        let doorZoneMaxAbsX = 0;
                         for (let i = 0; i < items.length; i++) {
                             const it = items[i];
                             it.geom.applyMatrix4(normMat);
                             it.geom.userData = { sharedGeom: !0 };
-                            if (cfg.tireMat && it.mat && it.mat.name === cfg.tireMat) {
-                                const pos = it.geom.attributes.position;
-                                for (let k = 0; k < pos.count; k++) {
-                                    const x = pos.getX(k), y = pos.getY(k), z = pos.getZ(k);
+                            const pos = it.geom.attributes.position;
+                            if (!pos) continue;
+                            const isTire = !!(cfg.tireMat && it.mat && it.mat.name === cfg.tireMat);
+                            for (let k = 0; k < pos.count; k++) {
+                                const x = pos.getX(k), y = pos.getY(k), z = pos.getZ(k);
+                                if (z >= -0.68 && z <= 0.52 && y >= -0.64 && y <= -0.25) {
+                                    const ax = Math.abs(x);
+                                    if (ax > doorZoneMaxAbsX) doorZoneMaxAbsX = ax;
+                                }
+                                if (isTire) {
                                     const q = (x > 0 ? 0 : 1) + (z > 0 ? 0 : 2);
                                     const tb = tireBoxes[q];
                                     tb.count++;
@@ -27938,6 +27945,49 @@
                                 bodyRoot.add(targetParent);
                             }
                         }
+                        {
+                            const chassisPivot = partPivots[7];
+                            const cabinHalfW = Math.max(0.42, (doorZoneMaxAbsX > 0.45 ? doorZoneMaxAbsX : 0.74) - 0.06);
+                            const spineHalfW = Math.max(0.28, Math.min(0.44, cabinHalfW * 0.62));
+                            const floorMat = new Vc({
+                                color: 592655,
+                                roughness: 0.94,
+                                metalness: 0.05,
+                                side: M
+                            });
+                            floorMat.userData = { lamanteRole: null, origTransparent: !1, origOpacity: 1 };
+                            const cabinFloorGeom = new zr(cabinHalfW * 2, 0.055, 1.34);
+                            cabinFloorGeom.translate(0, -0.535 - partDefs[7].pivot.cy, -0.08 - partDefs[7].pivot.cz);
+                            cabinFloorGeom.userData = { sharedGeom: !0 };
+                            const cabinFloorMesh = new Br(cabinFloorGeom, floorMat);
+                            cabinFloorMesh.userData = { sharedGeom: !0 };
+                            chassisPivot.add(cabinFloorMesh);
+
+                            const spineFloorGeom = new zr(spineHalfW * 2, 0.055, 2.66);
+                            spineFloorGeom.translate(0, -0.54 - partDefs[7].pivot.cy, -0.08 - partDefs[7].pivot.cz);
+                            spineFloorGeom.userData = { sharedGeom: !0 };
+                            const spineFloorMesh = new Br(spineFloorGeom, floorMat);
+                            spineFloorMesh.userData = { sharedGeom: !0 };
+                            chassisPivot.add(spineFloorMesh);
+
+                            const frontBulkheadGeom = new zr(cabinHalfW * 1.92, 0.34, 0.05);
+                            frontBulkheadGeom.translate(0, -0.38 - partDefs[7].pivot.cy, 0.56 - partDefs[7].pivot.cz);
+                            frontBulkheadGeom.userData = { sharedGeom: !0 };
+                            const frontBulkheadMesh = new Br(frontBulkheadGeom, floorMat);
+                            frontBulkheadMesh.userData = { sharedGeom: !0 };
+                            chassisPivot.add(frontBulkheadMesh);
+
+                            const rearBulkheadGeom = new zr(cabinHalfW * 1.92, 0.34, 0.05);
+                            rearBulkheadGeom.translate(0, -0.38 - partDefs[7].pivot.cy, -0.72 - partDefs[7].pivot.cz);
+                            rearBulkheadGeom.userData = { sharedGeom: !0 };
+                            const rearBulkheadMesh = new Br(rearBulkheadGeom, floorMat);
+                            rearBulkheadMesh.userData = { sharedGeom: !0 };
+                            chassisPivot.add(rearBulkheadMesh);
+
+                            if (!chassisPivot.parent) {
+                                bodyRoot.add(chassisPivot);
+                            }
+                        }
                         if (Pg.applyCarEditsToBody) {
                             Pg.applyCarEditsToBody(bodyRoot, cfg.id);
                         }
@@ -28066,29 +28116,29 @@
                         {
                             id: "zigzag_twin",
                             name: "Mega Zig-Zag",
-                            color: 15792127,
-                            tipScale: 1.0,
+                            color: 14805232,
+                            tipScale: 0.74,
                             pipes: [
                                 {
-                                    r: 0.066,
+                                    r: 0.048,
                                     slash: 1.45,
                                     pts: [
-                                        [-0.16, -0.46, -1.75],
-                                        [-0.20, -0.47, -2.14],
-                                        [-0.23, -0.02, -2.30],
-                                        [-0.26, -0.34, -2.48],
-                                        [-0.30, 1.32, -2.66]
+                                        [-0.15, -0.46, -1.75],
+                                        [-0.18, -0.47, -2.01],
+                                        [-0.20, -0.14, -2.12],
+                                        [-0.22, -0.36, -2.23],
+                                        [-0.25, 0.68, -2.35]
                                     ]
                                 },
                                 {
-                                    r: 0.066,
+                                    r: 0.048,
                                     slash: 1.45,
                                     pts: [
-                                        [0.16, -0.46, -1.75],
-                                        [0.20, -0.47, -2.14],
-                                        [0.23, 0.08, -2.34],
-                                        [0.27, -0.26, -2.54],
-                                        [0.34, 1.62, -2.74]
+                                        [0.15, -0.46, -1.75],
+                                        [0.18, -0.47, -2.01],
+                                        [0.20, -0.07, -2.14],
+                                        [0.23, -0.30, -2.26],
+                                        [0.28, 0.88, -2.40]
                                     ]
                                 }
                             ]
@@ -28096,43 +28146,43 @@
                         {
                             id: "sky_quad",
                             name: "Quad Sky Spears",
-                            color: 14742015,
-                            tipScale: 0.92,
+                            color: 14805232,
+                            tipScale: 0.68,
                             pipes: [
                                 {
-                                    r: 0.060,
+                                    r: 0.044,
                                     slash: 1.5,
                                     pts: [
-                                        [-0.26, -0.46, -1.75],
-                                        [-0.32, -0.47, -2.10],
-                                        [-0.64, 1.22, -2.48]
+                                        [-0.24, -0.46, -1.75],
+                                        [-0.28, -0.47, -1.98],
+                                        [-0.48, 0.62, -2.24]
                                     ]
                                 },
                                 {
-                                    r: 0.064,
+                                    r: 0.047,
                                     slash: 1.5,
                                     pts: [
-                                        [-0.09, -0.46, -1.75],
-                                        [-0.12, -0.47, -2.12],
-                                        [-0.26, 1.68, -2.54]
+                                        [-0.08, -0.46, -1.75],
+                                        [-0.10, -0.47, -2.00],
+                                        [-0.20, 0.90, -2.28]
                                     ]
                                 },
                                 {
-                                    r: 0.064,
+                                    r: 0.047,
                                     slash: 1.5,
                                     pts: [
-                                        [0.09, -0.46, -1.75],
-                                        [0.12, -0.47, -2.12],
-                                        [0.26, 1.68, -2.54]
+                                        [0.08, -0.46, -1.75],
+                                        [0.10, -0.47, -2.00],
+                                        [0.20, 0.90, -2.28]
                                     ]
                                 },
                                 {
-                                    r: 0.060,
+                                    r: 0.044,
                                     slash: 1.5,
                                     pts: [
-                                        [0.26, -0.46, -1.75],
-                                        [0.32, -0.47, -2.10],
-                                        [0.64, 1.22, -2.48]
+                                        [0.24, -0.46, -1.75],
+                                        [0.28, -0.47, -1.98],
+                                        [0.48, 0.62, -2.24]
                                     ]
                                 }
                             ]
@@ -28140,40 +28190,40 @@
                         {
                             id: "trident_beast",
                             name: "Triple Lightning",
-                            color: 16185855,
-                            tipScale: 0.98,
+                            color: 14805232,
+                            tipScale: 0.72,
                             pipes: [
                                 {
-                                    r: 0.064,
+                                    r: 0.047,
                                     slash: 1.4,
                                     pts: [
-                                        [-0.22, -0.46, -1.75],
-                                        [-0.28, -0.47, -2.08],
-                                        [-0.50, 0.04, -2.26],
-                                        [-0.35, 0.30, -2.44],
-                                        [-0.72, 1.38, -2.66]
+                                        [-0.20, -0.46, -1.75],
+                                        [-0.24, -0.47, -1.97],
+                                        [-0.38, -0.10, -2.10],
+                                        [-0.28, 0.08, -2.22],
+                                        [-0.52, 0.72, -2.36]
                                     ]
                                 },
                                 {
-                                    r: 0.070,
+                                    r: 0.052,
                                     slash: 1.5,
                                     pts: [
                                         [0.0, -0.46, -1.75],
-                                        [0.0, -0.47, -2.14],
-                                        [0.0, 0.12, -2.32],
-                                        [0.0, -0.10, -2.50],
-                                        [0.0, 1.74, -2.72]
+                                        [0.0, -0.47, -2.01],
+                                        [0.0, -0.05, -2.13],
+                                        [0.0, -0.20, -2.25],
+                                        [0.0, 0.94, -2.40]
                                     ]
                                 },
                                 {
-                                    r: 0.064,
+                                    r: 0.047,
                                     slash: 1.4,
                                     pts: [
-                                        [0.22, -0.46, -1.75],
-                                        [0.28, -0.47, -2.08],
-                                        [0.50, 0.04, -2.26],
-                                        [0.35, 0.30, -2.44],
-                                        [0.72, 1.38, -2.66]
+                                        [0.20, -0.46, -1.75],
+                                        [0.24, -0.47, -1.97],
+                                        [0.38, -0.10, -2.10],
+                                        [0.28, 0.08, -2.22],
+                                        [0.52, 0.72, -2.36]
                                     ]
                                 }
                             ]
@@ -28181,31 +28231,31 @@
                         {
                             id: "star_mega",
                             name: "Bosozoku Star",
-                            color: 16578535,
-                            tipScale: 1.02,
+                            color: 14805232,
+                            tipScale: 0.75,
                             pipes: [
                                 {
-                                    r: 0.062,
+                                    r: 0.046,
                                     slash: 1.4,
                                     pts: [
-                                        [-0.16, -0.46, -1.75],
-                                        [-0.22, -0.47, -2.12],
-                                        [-0.56, 0.00, -2.26],
-                                        [-0.80, 0.56, -2.38],
-                                        [-0.28, 0.68, -2.44],
-                                        [-0.36, 1.62, -2.60]
+                                        [-0.15, -0.46, -1.75],
+                                        [-0.19, -0.47, -1.99],
+                                        [-0.42, -0.12, -2.09],
+                                        [-0.58, 0.24, -2.18],
+                                        [-0.22, 0.34, -2.23],
+                                        [-0.28, 0.88, -2.34]
                                     ]
                                 },
                                 {
-                                    r: 0.062,
+                                    r: 0.046,
                                     slash: 1.4,
                                     pts: [
-                                        [0.16, -0.46, -1.75],
-                                        [0.22, -0.47, -2.12],
-                                        [0.56, 0.00, -2.26],
-                                        [0.80, 0.56, -2.38],
-                                        [0.28, 0.68, -2.44],
-                                        [0.36, 1.62, -2.60]
+                                        [0.15, -0.46, -1.75],
+                                        [0.19, -0.47, -1.99],
+                                        [0.42, -0.12, -2.09],
+                                        [0.58, 0.24, -2.18],
+                                        [0.22, 0.34, -2.23],
+                                        [0.28, 0.88, -2.34]
                                     ]
                                 }
                             ]
@@ -28213,25 +28263,25 @@
                         {
                             id: "cannon_dual",
                             name: "Twin Bazookas",
-                            color: 15134975,
-                            tipScale: 1.16,
+                            color: 14805232,
+                            tipScale: 0.84,
                             pipes: [
                                 {
-                                    r: 0.106,
+                                    r: 0.074,
                                     slash: 1.15,
                                     pts: [
-                                        [-0.30, -0.46, -1.75],
-                                        [-0.36, -0.46, -2.04],
-                                        [-0.50, 0.88, -2.68]
+                                        [-0.26, -0.46, -1.75],
+                                        [-0.31, -0.46, -1.95],
+                                        [-0.40, 0.42, -2.36]
                                     ]
                                 },
                                 {
-                                    r: 0.106,
+                                    r: 0.074,
                                     slash: 1.15,
                                     pts: [
-                                        [0.30, -0.46, -1.75],
-                                        [0.36, -0.46, -2.04],
-                                        [0.50, 0.88, -2.68]
+                                        [0.26, -0.46, -1.75],
+                                        [0.31, -0.46, -1.95],
+                                        [0.40, 0.42, -2.36]
                                     ]
                                 }
                             ]
@@ -28239,27 +28289,27 @@
                         {
                             id: "victory_v",
                             name: "Colossal V-Towers",
-                            color: 15596543,
-                            tipScale: 1.04,
+                            color: 14805232,
+                            tipScale: 0.76,
                             pipes: [
                                 {
-                                    r: 0.070,
+                                    r: 0.052,
                                     slash: 1.55,
                                     pts: [
-                                        [-0.14, -0.46, -1.75],
-                                        [-0.17, -0.47, -2.16],
-                                        [-0.28, -0.18, -2.34],
-                                        [-0.82, 1.72, -2.68]
+                                        [-0.13, -0.46, -1.75],
+                                        [-0.15, -0.47, -2.02],
+                                        [-0.23, -0.24, -2.15],
+                                        [-0.58, 0.92, -2.38]
                                     ]
                                 },
                                 {
-                                    r: 0.070,
+                                    r: 0.052,
                                     slash: 1.55,
                                     pts: [
-                                        [0.14, -0.46, -1.75],
-                                        [0.17, -0.47, -2.16],
-                                        [0.28, -0.18, -2.34],
-                                        [0.82, 1.72, -2.68]
+                                        [0.13, -0.46, -1.75],
+                                        [0.15, -0.47, -2.02],
+                                        [0.23, -0.24, -2.15],
+                                        [0.58, 0.92, -2.38]
                                     ]
                                 }
                             ]
@@ -28278,9 +28328,10 @@
                         const exGroup = new Br(new GeomCtor, []);
                         exGroup.name = "part_exhaust";
                         const chromeMat = new Vc({
-                            color: def.color || 15792127,
-                            metalness: 0.86,
-                            roughness: 0.18,
+                            color: 14805232,
+                            emissive: 2896182,
+                            metalness: 0.36,
+                            roughness: 0.22,
                             side: M
                         });
                         chromeMat.userData = { lamanteRole: null, origTransparent: !1, origOpacity: 1 };
@@ -28607,13 +28658,17 @@
                     const glbQueue = [];
                     let glbActive = !1;
                     const sleepMs = ms => new Promise((r => setTimeout(r, ms)));
-                    const fetchGlbChunked = async url => {
+                    const fetchGlbChunked = async (url, onFileProg) => {
                         const CHUNK_SIZE = 4 * 1024 * 1024;
                         const firstRes = await fetch(url, {
                             credentials: "same-origin",
                             headers: { Range: "bytes=0-" + (CHUNK_SIZE - 1) }
                         });
-                        if (200 === firstRes.status) return firstRes.arrayBuffer();
+                        if (200 === firstRes.status) {
+                            const ab = await firstRes.arrayBuffer();
+                            if (onFileProg) onFileProg(1);
+                            return ab;
+                        }
                         if (206 !== firstRes.status) throw new Error("HTTP " + firstRes.status);
                         const cr = firstRes.headers.get("Content-Range") || "";
                         const m = /\/(\d+)$/.exec(cr);
@@ -28623,6 +28678,7 @@
                         const out = new Uint8Array(total);
                         out.set(firstBuf, 0);
                         let offset = firstBuf.byteLength;
+                        if (onFileProg && total > 0) onFileProg(Math.min(1, offset / total));
                         while (offset < total) {
                             const end = Math.min(offset + CHUNK_SIZE - 1, total - 1);
                             let chunkData = null;
@@ -28644,19 +28700,46 @@
                             if (!chunkData) throw lastChunkErr || new Error("Chunk fetch failed");
                             out.set(chunkData, offset);
                             offset += chunkData.byteLength;
+                            if (onFileProg && total > 0) onFileProg(Math.min(1, offset / total));
                         }
                         return out.buffer;
                     };
-                    const fetchGlbBuffer = async url => {
+                    const fetchGlbBuffer = async (url, onFileProg) => {
                         let lastErr = null;
                         for (let attempt = 0; attempt < 3; attempt++) {
                             try {
                                 if (attempt === 0) {
                                     const res = await fetch(url, { credentials: "same-origin" });
                                     if (!res.ok) throw new Error("HTTP " + res.status);
-                                    return await res.arrayBuffer();
+                                    const cl = parseInt(res.headers.get("Content-Length") || "0", 10);
+                                    if (res.body && res.body.getReader && cl > 0) {
+                                        const reader = res.body.getReader();
+                                        const out = new Uint8Array(cl);
+                                        let offset = 0;
+                                        let lastRep = 0;
+                                        while (!0) {
+                                            const { done, value } = await reader.read();
+                                            if (done) break;
+                                            if (value && value.byteLength) {
+                                                if (offset + value.byteLength <= out.byteLength) {
+                                                    out.set(value, offset);
+                                                }
+                                                offset += value.byteLength;
+                                                const frac = Math.min(1, offset / cl);
+                                                if (onFileProg && (frac - lastRep >= 0.08 || frac >= 1)) {
+                                                    lastRep = frac;
+                                                    onFileProg(frac);
+                                                }
+                                            }
+                                        }
+                                        if (offset === cl) return out.buffer;
+                                        return out.slice(0, offset).buffer;
+                                    }
+                                    const ab = await res.arrayBuffer();
+                                    if (onFileProg) onFileProg(1);
+                                    return ab;
                                 }
-                                return await fetchGlbChunked(url);
+                                return await fetchGlbChunked(url, onFileProg);
                             } catch (err) {
                                 lastErr = err;
                                 await sleepMs(400 * (attempt + 1));
@@ -28677,9 +28760,13 @@
                         const item = glbQueue.shift();
                         (async () => {
                             try {
-                                const buf = await fetchGlbBuffer(item.cfg.url);
+                                const buf = await fetchGlbBuffer(item.cfg.url, (frac => {
+                                    item.progCbs.forEach((cb => cb(frac * 0.85)));
+                                }));
+                                item.progCbs.forEach((cb => cb(0.92)));
                                 const gltf = await parseGlbBuffer(buf, item.cfg.url);
                                 Pg.carModels[item.cfg.id] = buildGlbCarModel(gltf, item.cfg);
+                                item.progCbs.forEach((cb => cb(1)));
                                 item.resolve(Pg.carModels[item.cfg.id]);
                             } catch (err) {
                                 console.warn("Could not load custom car model " + item.cfg.url, err);
@@ -28691,18 +28778,23 @@
                             }
                         })();
                     };
-                    Pg.ensureCarModel = function(modelId, prioritize) {
+                    Pg.ensureCarModel = function(modelId, prioritize, onProg) {
                         if (!modelId || "classic" === modelId) {
+                            if (onProg) onProg(1);
                             return Promise.resolve(Pg.models.chassis);
                         }
                         if (Pg.carModels[modelId]) {
+                            if (onProg) onProg(1);
                             return Promise.resolve(Pg.carModels[modelId]);
                         }
                         const cfg = Pg._customCarConfigMap && Pg._customCarConfigMap[modelId];
                         if (!cfg) {
+                            if (onProg) onProg(1);
                             return Promise.resolve(Pg.models.chassis);
                         }
                         if (Pg._carModelPromises[modelId]) {
+                            const existingQ = glbQueue.find((q => q.cfg.id === modelId));
+                            if (existingQ && onProg) existingQ.progCbs.push(onProg);
                             if (prioritize) {
                                 const qIdx = glbQueue.findIndex((q => q.cfg.id === modelId));
                                 if (qIdx > 0) {
@@ -28713,7 +28805,7 @@
                             return Pg._carModelPromises[modelId];
                         }
                         const p = new Promise((resolve => {
-                            const entry = { cfg: cfg, resolve: resolve };
+                            const entry = { cfg: cfg, resolve: resolve, progCbs: onProg ? [onProg] : [] };
                             prioritize ? glbQueue.unshift(entry) : glbQueue.push(entry);
                             pumpGlbQueue();
                         }));
@@ -28721,13 +28813,35 @@
                         return p;
                     };
 
-                    const startupModelId = Pg.getSelectedCarModelId();
-                    if ("classic" !== startupModelId && Pg._customCarConfigMap[startupModelId]) {
-                        e.addResource();
-                        Pg.ensureCarModel(startupModelId, !0).finally((() => {
-                            e.loadedResource();
-                        }));
-                    }
+                    Pg.getMissingCarModels = function() {
+                        const customList = (Pg.carModelList || []).filter((m => "classic" !== m.id));
+                        return customList.filter((m => !(Pg.carModels && Pg.carModels[m.id])));
+                    };
+
+                    Pg.installMissingCarModels = async function(onProgress) {
+                        const missing = Pg.getMissingCarModels();
+                        const total = missing.length;
+                        if (0 === total) {
+                            Pg._customModelsInstalled = !0;
+                            if (onProgress) onProgress(100, "");
+                            return;
+                        }
+                        for (let i = 0; i < total; i++) {
+                            const m = missing[i];
+                            const basePct = (i / total) * 100;
+                            const spanPct = (1 / total) * 100;
+                            if (onProgress) onProgress(Math.max(2, Math.round(basePct + spanPct * 0.04)), m.name);
+                            await Pg.ensureCarModel(m.id, !0, (frac => {
+                                if (onProgress) {
+                                    const pct = Math.min(99, Math.round(basePct + spanPct * (0.04 + frac * 0.92)));
+                                    onProgress(pct, m.name);
+                                }
+                            }));
+                            if (onProgress) onProgress(Math.round(((i + 1) / total) * 100), m.name);
+                        }
+                        Pg._customModelsInstalled = !0;
+                        if (onProgress) onProgress(100, "");
+                    };
 
                     e.loadedResource()
                 }
@@ -37207,6 +37321,7 @@
             GC(this, _C, "f").appendChild(M),
             GC(this, IC, "f").push(M);
             document.body.classList.toggle("lamante-rainbow-highlight", "true" === localStorage.getItem("lamante_rainbow_highlight"));
+            document.body.classList.toggle("lamante-rainbow-borders", "true" === localStorage.getItem("lamante_rainbow_borders"));
             const LS = document.createElement("button");
             LS.className = "hidden",
             LS.dataset.lamanteSettings = "true",
@@ -37229,6 +37344,8 @@
                 let pendingVal = initialVal;
                 const initialRainbowHighlight = "true" === localStorage.getItem("lamante_rainbow_highlight") ? "true" : "false";
                 let pendingRainbowHighlight = initialRainbowHighlight;
+                const initialRainbowBorders = "true" === localStorage.getItem("lamante_rainbow_borders") ? "true" : "false";
+                let pendingRainbowBorders = initialRainbowBorders;
                 const initialBackfire = "false" === localStorage.getItem("lamante_back_fire") ? "false" : "true";
                 let pendingBackfire = initialBackfire;
                 const initialScreen43 = "true" === localStorage.getItem("lamante_screen_ratio_4_3") ? "true" : "false";
@@ -37297,6 +37414,38 @@
                     rhOptBtns.push(ob);
                 }));
                 containerEl.appendChild(rhRow);
+
+                const rbRow = document.createElement("div");
+                rbRow.className = "setting";
+                const rbLabelEl = document.createElement("p");
+                rbLabelEl.className = "rainbow-skin-text";
+                rbLabelEl.textContent = "Rainbow Borders";
+                rbRow.appendChild(rbLabelEl);
+                const rbBtnWrap = document.createElement("div");
+                rbBtnWrap.className = "button-wrapper";
+                rbRow.appendChild(rbBtnWrap);
+                const rbOptBtns = [];
+                const updateRainbowBordersSelection = val => {
+                    pendingRainbowBorders = val;
+                    localStorage.setItem("lamante_rainbow_borders", val);
+                    document.body.classList.toggle("lamante-rainbow-borders", "true" === val);
+                    rbOptBtns.forEach((b => {
+                        b.className = b.dataset.val === val ? "button selected" : "button";
+                    }));
+                };
+                [{ title: t.get("Off"), value: "false" }, { title: t.get("On"), value: "true" }].forEach(( ({ title: optTitle, value: optVal }) => {
+                    const ob = document.createElement("button");
+                    ob.dataset.val = optVal;
+                    ob.className = optVal === pendingRainbowBorders ? "button selected" : "button";
+                    ob.textContent = optTitle;
+                    ob.addEventListener("click", ( () => {
+                        n.playUIClick(),
+                        updateRainbowBordersSelection(optVal);
+                    }));
+                    rbBtnWrap.appendChild(ob);
+                    rbOptBtns.push(ob);
+                }));
+                containerEl.appendChild(rbRow);
 
                 const bfRow = document.createElement("div");
                 bfRow.className = "setting";
@@ -37549,100 +37698,47 @@
                         const w = canvas.width;
                         const h = canvas.height;
                         ctx.clearRect(0, 0, w, h);
-                        const palettes = {
-                            jesko: { body: "#f8fafc", accent: "#22d3ee", stripe: "#0ea5e9", shape: "hyper" },
-                            f1: { body: "#1e3a8a", accent: "#ef4444", stripe: "#facc15", shape: "f1" },
-                            huracan: { body: "#84cc16", accent: "#111827", stripe: "#bef264", shape: "wedge" },
-                            chiron: { body: "#2563eb", accent: "#0f172a", stripe: "#60a5fa", shape: "bugatti" },
-                            ferrari296: { body: "#dc2626", accent: "#111827", stripe: "#facc15", shape: "wedge" },
-                            funny: { body: "#ef4444", accent: "#facc15", stripe: "#fb923c", shape: "stock" }
-                        };
-                        const pal = palettes[m.id] || { body: "#60a5fa", accent: "#0f172a", stripe: "#ffffff", shape: "wedge" };
-
-                        const ed = Pg.getCarEdits ? Pg.getCarEdits(m.id) : null;
-                        if (ed && ed.exhaust && ed.exhaust.id && "none" !== ed.exhaust.id) {
-                            ctx.save();
-                            ctx.strokeStyle = "#e2e8f0";
-                            ctx.lineWidth = 7;
-                            ctx.lineJoin = "miter";
-                            ctx.beginPath();
-                            ctx.moveTo(w * 0.22, h * 0.62);
-                            ctx.lineTo(w * 0.14, h * 0.56);
-                            ctx.lineTo(w * 0.17, h * 0.42);
-                            ctx.lineTo(w * 0.08, h * 0.12);
-                            ctx.stroke();
-                            ctx.beginPath();
-                            ctx.moveTo(w * 0.25, h * 0.62);
-                            ctx.lineTo(w * 0.18, h * 0.54);
-                            ctx.lineTo(w * 0.22, h * 0.38);
-                            ctx.lineTo(w * 0.14, h * 0.07);
-                            ctx.stroke();
-                            ctx.restore();
+                        if (Pg.carModels && Pg.carModels[m.id]) {
+                            if (!Pg._cardThumbRenderer || !Pg._cardThumbCanvas || !Pg._cardThumbCar || !Pg._cardThumbCam) {
+                                const tc = document.createElement("canvas");
+                                tc.width = 280;
+                                tc.height = 210;
+                                const tr = new HM(tc, null, !1, !0);
+                                const tCam = new _a(-1.333, 1.333, 1, -1, 0.1, 1e4);
+                                tCam.position.set(1e3, 680, 1e3);
+                                tCam.lookAt(0, -0.05, -0.05);
+                                tCam.zoom = 0.49;
+                                tCam.position.add(new Un(0.05, 0.18, 0));
+                                tCam.updateProjectionMatrix();
+                                tr.scene.add(tCam);
+                                tr.setCamera(tCam);
+                                const tCar = new Uv(null, { position: new Un, quaternion: new Dn }, null, null, !1, tr, null, null, null, null);
+                                tCar._isEditorCar = !0;
+                                tCar.update(0);
+                                Pg._cardThumbCanvas = tc;
+                                Pg._cardThumbRenderer = tr;
+                                Pg._cardThumbCam = tCam;
+                                Pg._cardThumbCar = tCar;
+                            }
+                            Pg._cardThumbCar.setCarModel(m.id);
+                            Pg._cardThumbCar.setColors(o.getCarColors());
+                            Pg._cardThumbCar.update(0);
+                            Pg._cardThumbRenderer.clear();
+                            Pg._cardThumbRenderer.update(new Un);
+                            ctx.drawImage(Pg._cardThumbCanvas, 0, 0, w, h);
+                            return;
                         }
-
-                        ctx.fillStyle = "rgba(0,0,0,0.45)";
-                        ctx.beginPath();
-                        ctx.ellipse(w * 0.52, h * 0.78, w * 0.36, h * 0.07, 0, 0, Math.PI * 2);
-                        ctx.fill();
-
-                        ctx.save();
-                        ctx.fillStyle = pal.body;
-                        ctx.strokeStyle = "#030712";
-                        ctx.lineWidth = 5;
-                        ctx.beginPath();
-                        if ("f1" === pal.shape) {
-                            ctx.moveTo(w * 0.16, h * 0.66);
-                            ctx.lineTo(w * 0.20, h * 0.44);
-                            ctx.lineTo(w * 0.34, h * 0.50);
-                            ctx.lineTo(w * 0.52, h * 0.46);
-                            ctx.lineTo(w * 0.88, h * 0.60);
-                            ctx.lineTo(w * 0.88, h * 0.70);
-                            ctx.lineTo(w * 0.16, h * 0.70);
-                        } else if ("stock" === pal.shape) {
-                            ctx.moveTo(w * 0.16, h * 0.68);
-                            ctx.lineTo(w * 0.20, h * 0.48);
-                            ctx.lineTo(w * 0.36, h * 0.36);
-                            ctx.lineTo(w * 0.62, h * 0.36);
-                            ctx.lineTo(w * 0.78, h * 0.48);
-                            ctx.lineTo(w * 0.88, h * 0.56);
-                            ctx.lineTo(w * 0.88, h * 0.69);
-                            ctx.lineTo(w * 0.16, h * 0.69);
-                        } else {
-                            ctx.moveTo(w * 0.15, h * 0.68);
-                            ctx.lineTo(w * 0.18, h * 0.47);
-                            ctx.lineTo(w * 0.35, h * 0.44);
-                            ctx.lineTo(w * 0.50, h * 0.37);
-                            ctx.lineTo(w * 0.68, h * 0.45);
-                            ctx.lineTo(w * 0.88, h * 0.55);
-                            ctx.lineTo(w * 0.88, h * 0.69);
-                            ctx.lineTo(w * 0.15, h * 0.69);
+                        ctx.fillStyle = "#94a3b8";
+                        ctx.font = "20px ForcedSquare, Arial, sans-serif";
+                        ctx.textAlign = "center";
+                        ctx.fillText("Loading 3D preview...", w * 0.5, h * 0.52);
+                        if (Pg.ensureCarModel) {
+                            Pg.ensureCarModel(m.id, !0).then((() => {
+                                if (Pg.carModels && Pg.carModels[m.id]) {
+                                    drawCarCardCanvas(canvas, m);
+                                }
+                            }));
                         }
-                        ctx.closePath();
-                        ctx.fill();
-                        ctx.stroke();
-
-                        ctx.fillStyle = "#0f172a";
-                        ctx.beginPath();
-                        ctx.moveTo(w * 0.38, h * 0.47);
-                        ctx.lineTo(w * 0.50, h * 0.39);
-                        ctx.lineTo(w * 0.64, h * 0.47);
-                        ctx.closePath();
-                        ctx.fill();
-
-                        ctx.fillStyle = pal.stripe;
-                        ctx.fillRect(w * 0.22, h * 0.57, w * 0.58, h * 0.045);
-
-                        [0.30, 0.74].forEach((wx => {
-                            ctx.fillStyle = "#090d16";
-                            ctx.beginPath();
-                            ctx.arc(w * wx, h * 0.69, w * 0.095, 0, Math.PI * 2);
-                            ctx.fill();
-                            ctx.fillStyle = "#cbd5e1";
-                            ctx.beginPath();
-                            ctx.arc(w * wx, h * 0.69, w * 0.052, 0, Math.PI * 2);
-                            ctx.fill();
-                        }));
-                        ctx.restore();
                     };
 
                     const openCar3DEditor = (modelMeta, returnToPicker) => {
@@ -38534,6 +38630,8 @@
                     localStorage.setItem("lamante_rainbow_skin", initialVal);
                     localStorage.setItem("lamante_rainbow_highlight", initialRainbowHighlight);
                     document.body.classList.toggle("lamante-rainbow-highlight", "true" === initialRainbowHighlight);
+                    localStorage.setItem("lamante_rainbow_borders", initialRainbowBorders);
+                    document.body.classList.toggle("lamante-rainbow-borders", "true" === initialRainbowBorders);
                     localStorage.setItem("lamante_back_fire", initialBackfire);
                     localStorage.setItem("lamante_screen_ratio_4_3", initialScreen43);
                 };
@@ -38556,6 +38654,7 @@
                     n.playUIClick(),
                     updateSelection("false"),
                     updateRainbowHighlightSelection("false"),
+                    updateRainbowBordersSelection("false"),
                     updateBackfireSelection("false"),
                     updateScreen43Selection("false"),
                     pendingCarModel = "classic",
@@ -38572,6 +38671,8 @@
                     localStorage.setItem("lamante_rainbow_skin", pendingVal),
                     localStorage.setItem("lamante_rainbow_highlight", pendingRainbowHighlight),
                     document.body.classList.toggle("lamante-rainbow-highlight", "true" === pendingRainbowHighlight),
+                    localStorage.setItem("lamante_rainbow_borders", pendingRainbowBorders),
+                    document.body.classList.toggle("lamante-rainbow-borders", "true" === pendingRainbowBorders),
                     localStorage.setItem("lamante_back_fire", pendingBackfire),
                     localStorage.setItem("lamante_screen_ratio_4_3", pendingScreen43),
                     localStorage.setItem("lamante_car_model", pendingCarModel),
@@ -38685,6 +38786,178 @@
         }
         ,
         zC = function() {
+            const missingModels = Pg.getMissingCarModels ? Pg.getMissingCarModels() : [];
+            if (missingModels.length > 0 && !document.querySelector(".missing-models-menu")) {
+                GC(this, yC, "m", OC).call(this);
+                GC(this, yC, "m", FC).call(this);
+                const parentEl = GC(this, _C, "f");
+                const menuEl = document.createElement("div");
+                menuEl.className = "settings-menu missing-models-menu";
+                parentEl.appendChild(menuEl);
+
+                const titleEl = document.createElement("h2");
+                titleEl.textContent = "Missing Car Models";
+                menuEl.appendChild(titleEl);
+
+                const containerEl = document.createElement("div");
+                containerEl.className = "container";
+                menuEl.appendChild(containerEl);
+
+                const chooserBox = document.createElement("div");
+                chooserBox.className = "car-model-chooser";
+                containerEl.appendChild(chooserBox);
+
+                const missingLabel = document.createElement("p");
+                missingLabel.className = "chosen-car-model-label mm-missing-label";
+                missingLabel.append(document.createTextNode("This cars models are missing: "));
+                const missingSpan = document.createElement("span");
+                missingSpan.textContent = "[" + missingModels.map((m => m.name)).join(", ") + "]";
+                missingLabel.appendChild(missingSpan);
+                chooserBox.appendChild(missingLabel);
+
+                const qEl = document.createElement("p");
+                qEl.className = "chosen-car-model-label mm-question-label";
+                qEl.textContent = "Would you like to install them?";
+                chooserBox.appendChild(qEl);
+
+                const installMainBtn = document.createElement("button");
+                installMainBtn.className = "button choose-car-model-btn";
+                installMainBtn.innerHTML = '<img class="button-icon" src="images/apply.svg"> Install';
+                chooserBox.appendChild(installMainBtn);
+
+                const progArea = document.createElement("div");
+                progArea.className = "mm-progress-area hidden";
+                const progOuter = document.createElement("div");
+                progOuter.className = "mm-progress-outer";
+                const progTrack = document.createElement("div");
+                progTrack.className = "mm-progress-track";
+                const progFill = document.createElement("div");
+                progFill.className = "mm-progress-fill";
+                progTrack.appendChild(progFill);
+                progOuter.appendChild(progTrack);
+                progArea.appendChild(progOuter);
+                const progStatus = document.createElement("p");
+                progStatus.className = "mm-progress-status";
+                progStatus.innerHTML = "<span>0%</span>";
+                progArea.appendChild(progStatus);
+                chooserBox.appendChild(progArea);
+
+                const sectionHeader = document.createElement("h2");
+                sectionHeader.textContent = "Missing Models (" + missingModels.length + ")";
+                containerEl.appendChild(sectionHeader);
+
+                const rowStatusButtons = new Map;
+                missingModels.forEach((m => {
+                    const row = document.createElement("div");
+                    row.className = "setting";
+                    const p = document.createElement("p");
+                    p.textContent = m.name;
+                    row.appendChild(p);
+                    const bWrap = document.createElement("div");
+                    bWrap.className = "button-wrapper";
+                    const statusBtn = document.createElement("button");
+                    statusBtn.className = "button";
+                    statusBtn.disabled = !0;
+                    statusBtn.textContent = "Missing";
+                    bWrap.appendChild(statusBtn);
+                    row.appendChild(bWrap);
+                    containerEl.appendChild(row);
+                    rowStatusButtons.set(m.name, statusBtn);
+                }));
+
+                const footerWrap = document.createElement("div");
+                footerWrap.className = "button-wrapper";
+                menuEl.appendChild(footerWrap);
+                const installFooterBtn = document.createElement("button");
+                installFooterBtn.className = "button apply";
+                installFooterBtn.innerHTML = 'Install <img class="button-icon" src="images/apply.svg">';
+                footerWrap.appendChild(installFooterBtn);
+
+                let targetPct = 0;
+                let shownPct = 0;
+                let activeModelName = "";
+                let animRaf = 0;
+                let isInstalling = !1;
+
+                const updateRowStatuses = () => {
+                    missingModels.forEach((m => {
+                        const sb = rowStatusButtons.get(m.name);
+                        if (!sb) return;
+                        if (Pg._glbModelCache && Pg._glbModelCache.has(m.file)) {
+                            sb.className = "button selected";
+                            sb.textContent = "Installed";
+                        } else if (activeModelName === m.name) {
+                            sb.className = "button selected";
+                            sb.textContent = "Installing...";
+                        }
+                    }));
+                };
+
+                const tickPctCounter = () => {
+                    if (Math.abs(targetPct - shownPct) > 0.25) {
+                        shownPct += (targetPct - shownPct) * 0.16;
+                    } else {
+                        shownPct = targetPct;
+                    }
+                    const rounded = Math.round(shownPct);
+                    if (activeModelName) {
+                        progStatus.textContent = "Installing " + activeModelName + "... ";
+                        const sp = document.createElement("span");
+                        sp.textContent = rounded + "%";
+                        progStatus.appendChild(sp);
+                    } else if (rounded >= 100) {
+                        progStatus.innerHTML = "<span>100%</span> — All car models installed!";
+                    } else {
+                        progStatus.innerHTML = "<span>" + rounded + "%</span>";
+                    }
+                    if (Math.abs(targetPct - shownPct) > 0.25) {
+                        animRaf = requestAnimationFrame(tickPctCounter);
+                    } else {
+                        animRaf = 0;
+                    }
+                };
+
+                const setSmoothProgress = (pct, modelName) => {
+                    targetPct = Math.max(targetPct, Math.min(100, pct));
+                    activeModelName = modelName || "";
+                    progFill.style.width = targetPct + "%";
+                    updateRowStatuses();
+                    if (!animRaf) {
+                        animRaf = requestAnimationFrame(tickPctCounter);
+                    }
+                };
+
+                const startInstall = () => {
+                    if (isInstalling) return;
+                    isInstalling = !0;
+                    installMainBtn.disabled = !0;
+                    installMainBtn.style.display = "none";
+                    installFooterBtn.disabled = !0;
+                    installFooterBtn.textContent = "Installing...";
+                    qEl.textContent = "Installing missing car models...";
+                    progArea.classList.remove("hidden");
+                    setSmoothProgress(2, missingModels[0] ? missingModels[0].name : "");
+                    Pg.installMissingCarModels(((pct, mName) => {
+                        setSmoothProgress(pct, mName);
+                    })).then((() => {
+                        setSmoothProgress(100, "");
+                        updateRowStatuses();
+                        installFooterBtn.textContent = "Installed";
+                        setTimeout((() => {
+                            menuEl.classList.add("fade-out");
+                            setTimeout((() => {
+                                parentEl.contains(menuEl) && parentEl.removeChild(menuEl);
+                                GC(this, yC, "m", WC).call(this);
+                                GC(this, yC, "m", zC).call(this);
+                            }), 360);
+                        }), 650);
+                    }));
+                };
+
+                installMainBtn.addEventListener("click", startInstall);
+                installFooterBtn.addEventListener("click", startInstall);
+                return;
+            }
             GC(this, IC, "f").forEach((e => {
                 e.className = e.dataset && "true" === e.dataset.lamanteSettings ? "button-image button lamante-settings-btn" : "button-image button"
             }
