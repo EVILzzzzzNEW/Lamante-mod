@@ -1,0 +1,6 @@
+{
+  "name": "Lamante",
+  "description": "Lamante low-poly racing game with custom track editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

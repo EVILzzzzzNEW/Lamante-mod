@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: lamante
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /lamante/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /models/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /audio/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /lib/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /images/*
+        name: Cache-Control
+        value: public, max-age=604800

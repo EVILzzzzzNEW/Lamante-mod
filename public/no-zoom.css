@@ -1,0 +1,16 @@
+html,
+body {
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+  -webkit-touch-callout: none;
+}
+
+:where(#ui, #ui *, #transition-layer) {
+  touch-action: pan-x pan-y;
+  -webkit-touch-callout: none;
+}
+
+#screen {
+  touch-action: none;
+}
